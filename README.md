@@ -12,7 +12,7 @@ frontend/   React (Vite) app, one file per page
 3. Run:
    ```bash
    cd backend
-   ./mvnw spring-boot:run        # Windows: mvnw.cmd spring-boot:run
+  ./mvnw spring-boot:run "-Dspring-boot.run.profiles=dev"        # Windows: mvnw.cmd spring-boot:run
    ```
    Tables are created automatically (`ddl-auto=update`).
 
