@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <!-- Heading -->
+    <div class="text-center mb-5">
+
+        <h1>
+            Lost & Found Portal
+        </h1>
+
+        <p class="welcome-text">
+            Welcome User
+        </p>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+
+        <!-- Lost Item -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>Add Lost Item</h4>
+
+                    <p>
+                        Report your lost item
+                    </p>
+
+                    <a href="add-lost-item.html"
+                       class="btn btn-primary">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- View Lost -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>View Lost Items</h4>
+
+                    <p>
+                        Browse lost items
+                    </p>
+
+                    <a href="view-lost-items.html"
+                       class="btn btn-primary">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Found Item -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>Add Found Item</h4>
+
+                    <p>
+                        Submit found item
+                    </p>
+
+                    <a href="add-found-item.html"
+                       class="btn btn-success">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- View Found -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>View Found Items</h4>
+
+                    <p>
+                        Browse found items
+                    </p>
+
+                    <a href="view-found-items.html"
+                       class="btn btn-success">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Claims -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>Claims</h4>
+
+                    <p>
+                        View your claims
+                    </p>
+
+                    <a href="claims.html"
+                       class="btn btn-warning">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Logout -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>Logout</h4>
+
+                    <p>
+                        Logout from system
+                    </p>
+
+                    <button class="btn btn-danger"
+                            onclick="logout()">
+
+                        Logout
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!-- Match Items -->
+        <div class="col-md-4">
+
+            <div class="card dashboard-card shadow">
+
+                <div class="card-body text-center">
+
+                    <h4>Match Items</h4>
+
+                    <p>
+                        Find matching found items
+                    </p>
+
+                    <a href="match-items.html"
+                       class="btn btn-info">
+
+                        Open
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JS -->
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

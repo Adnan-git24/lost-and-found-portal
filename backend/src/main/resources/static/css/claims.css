@@ -1,0 +1,45 @@
+body {
+
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+
+    border: none;
+    border-radius: 15px;
+}
+
+.card-body {
+
+    padding: 25px;
+}
+
+h2 {
+
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.status {
+
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 8px;
+    color: white;
+}
+
+.pending {
+
+    background-color: orange;
+}
+
+.approved {
+
+    background-color: green;
+}
+
+.rejected {
+
+    background-color: red;
+}

@@ -1,0 +1,72 @@
+/* ---------- Landing ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 56px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 72px 24px 56px;
+}
+.hero-copy h1 { max-width: 13em; font-size: clamp(2.4rem, 5vw, 3.75rem); line-height: 1.04; letter-spacing: -0.025em; }
+.hero-copy p { max-width: 50ch; margin-top: 20px; color: var(--ink-2); font-size: 1.125rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+
+.hero-visual { display: flex; flex-direction: column; }
+.hero-visual .ticket:first-child { margin-right: 36px; }
+.hero-visual .ticket:nth-of-type(2) { margin-left: 36px; }
+.hero-match {
+  align-self: center;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: -10px 0;
+  padding: 6px 14px;
+  background: var(--tag-soft);
+  border: 1px solid #ecd18a;
+  border-radius: 999px;
+  color: var(--tag-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.hero-caption { margin-top: 14px; color: var(--ink-3); font-size: 0.85rem; text-align: center; }
+
+.steps { max-width: 1160px; margin: 0 auto; padding: 32px 24px 88px; }
+.steps h2 { margin-bottom: 24px; font-size: 1.6rem; }
+.steps ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.steps li { padding-top: 20px; border-top: 1px solid var(--line-2); }
+.step-no { display: grid; place-items: center; width: 32px; height: 32px; margin-bottom: 14px; border-radius: 50%; background: var(--ink); color: #fff; font-family: var(--font-display); font-weight: 700; }
+.steps h3 { margin-bottom: 6px; font-size: 1.2rem; }
+.steps li p { max-width: 38ch; color: var(--ink-2); }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; }
+  .steps ol { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .hero-visual .ticket:first-child { margin-right: 0; }
+  .hero-visual .ticket:nth-of-type(2) { margin-left: 0; }
+}
+
+/* ---------- Auth ---------- */
+.auth { display: flex; justify-content: center; padding: 56px 16px 80px; }
+.auth-card { width: 100%; max-width: 440px; padding: 32px; }
+.auth-card h1 { font-size: 1.6rem; }
+.auth-card > .muted { margin: 6px 0 24px; }
+.auth-card .field { margin-bottom: 16px; }
+.auth-card .btn-block { margin-top: 8px; }
+.auth-switch { margin-top: 20px; color: var(--ink-2); font-size: 0.93rem; text-align: center; }
+.auth-switch a { font-weight: 600; }
+
+/* ---------- Claim form ---------- */
+.claim-layout { display: grid; grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); gap: 24px; align-items: start; }
+.claim-layout .form-panel { max-width: none; }
+@media (max-width: 1000px) {
+  .claim-layout { grid-template-columns: 1fr; }
+}
+
+/* ---------- 404 ---------- */
+.not-found { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: 100vh; padding: 24px; text-align: center; }
+.not-found h1 { margin-top: 20px; font-size: 2rem; }
+.not-found p { color: var(--ink-2); margin-bottom: 8px; }

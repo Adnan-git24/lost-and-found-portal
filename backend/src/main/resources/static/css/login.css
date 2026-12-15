@@ -1,0 +1,40 @@
+body {
+
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+
+    border: none;
+    border-radius: 15px;
+}
+
+.card-body {
+
+    padding: 35px;
+}
+
+h2 {
+
+    font-weight: bold;
+    color: #198754;
+}
+
+.form-control {
+
+    height: 45px;
+    border-radius: 10px;
+}
+
+.btn-primary {
+
+    height: 45px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#message {
+
+    font-weight: bold;
+}

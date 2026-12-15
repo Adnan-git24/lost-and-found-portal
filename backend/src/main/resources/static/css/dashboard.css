@@ -1,0 +1,46 @@
+body {
+
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.welcome-text {
+
+    color: #555;
+    font-size: 18px;
+}
+
+.dashboard-card {
+
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+
+    transform: translateY(-5px);
+}
+
+.card-body {
+
+    padding: 30px;
+}
+
+.card h4 {
+
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn {
+
+    width: 120px;
+    border-radius: 10px;
+}
